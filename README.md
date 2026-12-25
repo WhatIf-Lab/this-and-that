@@ -2,7 +2,13 @@
 
 For all the little things. A local-first, installable everyday notebook by whatif-lab.
 
-## v1.0.0
+## v1.1.0
+
+Things to Remember: one-time, weekly, monthly and annual events; configurable advance alerts; optional best-effort notifications while the app runs; individual ICS calendar export with recurrence and alarm. Calendar apps may ignore imported alarms or recurrence rules: verify both after import. Calendar copies do not sync with this app; editing or deleting a reminder requires separately updating imported calendar events. On-device notification delivery while the PWA is closed is not supported without external scheduling infrastructure. Old backups migrate automatically with an empty reminder list.
+
+## v1.0.1
+
+Four color themes (Sage, Warm Paper, Soft Pastel, Slate), independently selectable Light/Dark/Match device mode, and optional matching of default notebook colors. Existing saved notebook colors and data are retained.
 
 Eight ready-to-use notebooks: Groceries, Household, To-do, Errands, Wishlist, Restock, Packing List and Meal Plan. Create additional notebooks, customize colors/icons, pin, hide and reorder them. Quick Jot, shopping mode, optional prices and quantities, receipt-based budget tracking (CAD), completed item history, and JSON backup/restore are included. No external libraries, accounts, analytics, or backend.
 
@@ -26,10 +32,10 @@ The `.nojekyll` file is optional for this plain static site; if a file picker hi
 
 ## Privacy and updates
 
-All data is stored locally in browser storage under the stable key `whatif-lab.this-and-that.data`. No cloud sync. Backups are plain JSON containing your personal data; keep them private and do not commit them to GitHub. Browser storage can be cleared or evicted, and separate installations/browsers may not share data. No encryption or PIN lock in this release. Due dates are recorded but push notifications are not implemented. Biweekly periods are fixed 14-day cycles anchored to January 5, 2026. A shopping receipt is assigned to one selected budget category; individual estimated prices do not create expense entries.
+All data is stored locally in browser storage under the stable key `whatif-lab.this-and-that.data`. No cloud sync. Backups are plain JSON containing your personal data; keep them private and do not commit them to GitHub. Browser storage can be cleared or evicted, and separate installations/browsers may not share data. No encryption or PIN lock in this release. Due dates are recorded. True server-driven background push is not implemented. Biweekly periods are fixed 14-day cycles anchored to January 5, 2026. A shopping receipt is assigned to one selected budget category; individual estimated prices do not create expense entries.
 
 Before an update, export a backup. Preserve the URL, storage key, and schema compatibility. Increment VERSION in `app.js` and CACHE in `sw.js` for future releases, then replace the source files. Do not clear site data to force an update. Close and reopen the web app when a new service worker becomes active.
 
 ## Status
 
-Initial implementation. JavaScript syntax checked; full device/browser and deployment testing required before relying on it for important records.
+Reminder and theme update. Full device and deployment testing required before relying on it for important records.
