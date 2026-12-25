@@ -2,6 +2,10 @@
 
 For all the little things. A local-first, installable everyday notebook by whatif-lab.
 
+## v1.1.1
+
+Budget > Categories > Manage lets you hide or show categories on the dashboard without deleting any records. Gas is available in the full category list by default (initially hidden unless already present in your data). Hidden categories remain available for expenses and budget limits; existing spending and limits still count in totals. Custom categories can be created using New category. Dashboard visibility is stored locally and included in backups. Previous reminders, themes, notebooks, expenses and budgets are preserved by the unchanged storage key and compatible schema.
+
 ## v1.1.0
 
 Things to Remember: one-time, weekly, monthly and annual events; configurable advance alerts; optional best-effort notifications while the app runs; individual ICS calendar export with recurrence and alarm. Calendar apps may ignore imported alarms or recurrence rules: verify both after import. Calendar copies do not sync with this app; editing or deleting a reminder requires separately updating imported calendar events. On-device notification delivery while the PWA is closed is not supported without external scheduling infrastructure. Old backups migrate automatically with an empty reminder list.
