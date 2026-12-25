@@ -1,0 +1,35 @@
+# this & that.
+
+For all the little things. A local-first, installable everyday notebook by whatif-lab.
+
+## v1.0.0
+
+Eight ready-to-use notebooks: Groceries, Household, To-do, Errands, Wishlist, Restock, Packing List and Meal Plan. Create additional notebooks, customize colors/icons, pin, hide and reorder them. Quick Jot, shopping mode, optional prices and quantities, receipt-based budget tracking (CAD), completed item history, and JSON backup/restore are included. No external libraries, accounts, analytics, or backend.
+
+## Deploy with GitHub Pages
+
+1. Create `whatif-lab/this-and-that` as a public repository (GitHub Free).
+2. Extract the release ZIP and upload the contents directly to the root of the `main` branch, not the enclosing folder. Commit changes.
+3. Open Settings > Pages > Build and deployment. Choose Deploy from a branch, `main`, `/(root)`, then Save.
+4. When the deployment succeeds, open the published URL shown in Pages, expected to be `https://whatif-lab.github.io/this-and-that/`.
+5. Install the web app through Safari > Share > Add to Home Screen on iPhone (Open as Web App if shown), or Chrome > menu > Install app / Add to Home screen on Android.
+
+The `.nojekyll` file is optional for this plain static site; if a file picker hides it, upload the other files and create an empty `.nojekyll` file in GitHub if needed.
+
+## First-use checks
+
+- All eight default notebooks are visible; add an item in Groceries and another in Household.
+- Open Shopping, check one item, finish shopping, enter a receipt total, and verify the unchecked item remains and one expense appears.
+- Set a budget and confirm remaining balance. Reload to verify data persistence.
+- Export a backup, add a temporary item, then restore the backup and verify that item is gone. Restore replaces current data.
+- After loading online and allowing the service worker to install, test opening offline.
+
+## Privacy and updates
+
+All data is stored locally in browser storage under the stable key `whatif-lab.this-and-that.data`. No cloud sync. Backups are plain JSON containing your personal data; keep them private and do not commit them to GitHub. Browser storage can be cleared or evicted, and separate installations/browsers may not share data. No encryption or PIN lock in this release. Due dates are recorded but push notifications are not implemented. Biweekly periods are fixed 14-day cycles anchored to January 5, 2026. A shopping receipt is assigned to one selected budget category; individual estimated prices do not create expense entries.
+
+Before an update, export a backup. Preserve the URL, storage key, and schema compatibility. Increment VERSION in `app.js` and CACHE in `sw.js` for future releases, then replace the source files. Do not clear site data to force an update. Close and reopen the web app when a new service worker becomes active.
+
+## Status
+
+Initial implementation. JavaScript syntax checked; full device/browser and deployment testing required before relying on it for important records.
