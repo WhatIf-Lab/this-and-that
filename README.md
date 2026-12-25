@@ -2,6 +2,10 @@
 
 For all the little things. A local-first, installable everyday notebook by whatif-lab.
 
+## v1.1.2
+
+Visible installed version, a one-time release notice, an Update available banner, an Update now button, and Settings > About > Check for updates. From this version onward, new workers wait until accepted or all old app windows are closed. Checks occur on launch, return to the app, online events and once per minute while visible. The previous version cannot show the new banner; close all old app windows and reopen after deployment to get v1.1.2. If necessary close again after the worker has downloaded. Do not clear website data. Personal storage key and schema are unchanged. The notice uses a separate local key. Update prompts are in-app, not background push notifications.
+
 ## v1.1.1
 
 Budget > Categories > Manage lets you hide or show categories on the dashboard without deleting any records. Gas is available in the full category list by default (initially hidden unless already present in your data). Hidden categories remain available for expenses and budget limits; existing spending and limits still count in totals. Custom categories can be created using New category. Dashboard visibility is stored locally and included in backups. Previous reminders, themes, notebooks, expenses and budgets are preserved by the unchanged storage key and compatible schema.
@@ -38,7 +42,7 @@ The `.nojekyll` file is optional for this plain static site; if a file picker hi
 
 All data is stored locally in browser storage under the stable key `whatif-lab.this-and-that.data`. No cloud sync. Backups are plain JSON containing your personal data; keep them private and do not commit them to GitHub. Browser storage can be cleared or evicted, and separate installations/browsers may not share data. No encryption or PIN lock in this release. Due dates are recorded. True server-driven background push is not implemented. Biweekly periods are fixed 14-day cycles anchored to January 5, 2026. A shopping receipt is assigned to one selected budget category; individual estimated prices do not create expense entries.
 
-Before an update, export a backup. Preserve the URL, storage key, and schema compatibility. Increment VERSION in `app.js` and CACHE in `sw.js` for future releases, then replace the source files. Do not clear site data to force an update. Close and reopen the web app when a new service worker becomes active.
+Before an update, export a backup. Preserve the URL, storage key, and schema compatibility. Increment VERSION in `app.js`, update the release-description text, increment CACHE in `sw.js`, and match the versioned app.js URL in `index.html` and the worker FILES list for every future release. Do not clear site data to force an update. Close and reopen the web app when a new service worker becomes active.
 
 ## Status
 
